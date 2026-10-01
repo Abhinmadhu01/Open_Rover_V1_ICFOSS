@@ -10,4 +10,8 @@
   <!-- Include Gazebo tags and plugins -->
   <xacro:include filename="mobile_base_gazebo.xacro" />
 
+  <!-- Include sensor plugins -->
+  <xacro:include filename="lidar.xacro" />
+  <xacro:include filename="depth_camera.xacro" />
+
 </robot>

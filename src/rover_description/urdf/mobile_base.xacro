@@ -214,14 +214,14 @@
   <!-- TF Dummy Links for Sensors -->
   <link name="camera_link" />
   <joint name="camera_joint" type="fixed">
-    <origin xyz="0.297328 0.0 0.158382" rpy="0 0 0" />
+    <origin xyz="0.30 0.0 0.158382" rpy="0 0 0" />
     <parent link="base_link" />
     <child link="camera_link" />
   </joint>
 
   <link name="lidar_link" />
   <joint name="lidar_joint" type="fixed">
-    <origin xyz="-0.00025 0.0005 0.166" rpy="0 0 0" />
+    <origin xyz="-0.00025 0.0005 0.23" rpy="0 0 0" />
     <parent link="base_link" />
     <child link="lidar_link" />
   </joint>
