@@ -6,5 +6,8 @@
 
   <!-- Include the mobile base -->
   <xacro:include filename="mobile_base.xacro" />
+  
+  <!-- Include Gazebo tags and plugins -->
+  <xacro:include filename="mobile_base_gazebo.xacro" />
 
 </robot>
