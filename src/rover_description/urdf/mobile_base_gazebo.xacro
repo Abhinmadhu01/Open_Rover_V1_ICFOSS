@@ -28,7 +28,7 @@
             <wheel_separation>0.553</wheel_separation>
             <wheel_radius>0.0762</wheel_radius>
             <frame_id>odom</frame_id>
-            <child_frame_id>base_link</child_frame_id>
+            <child_frame_id>base_footprint</child_frame_id>
             
         </plugin>
     </gazebo>
@@ -36,6 +36,10 @@
         <plugin filename="libignition-gazebo-joint-state-publisher-system.so" name="ignition::gazebo::systems::JointStatePublisher">
             <joint_name>left_wheel_motor</joint_name>
             <joint_name>right_wheel_motor</joint_name>
+            <joint_name>caster_base_front</joint_name>
+            <joint_name>front_caster_wheel</joint_name>
+            <joint_name>caster_base_rear</joint_name>
+            <joint_name>rear_caster_wheel</joint_name>
         </plugin>
     </gazebo>
 

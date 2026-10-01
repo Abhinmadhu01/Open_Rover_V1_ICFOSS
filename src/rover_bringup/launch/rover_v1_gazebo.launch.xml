@@ -1,27 +1,30 @@
 <launch>
-  <!-- Environment Variables for Gazebo so it can find the meshes -->
+  <let name="gazebo_config_path" value="$(find-pkg-share rover_bringup)/config/gazebo_bridge.yaml" />
+
   <set_env name="GZ_SIM_RESOURCE_PATH" value="$(find-pkg-share rover_description)/.." />
   <set_env name="IGN_GAZEBO_RESOURCE_PATH" value="$(find-pkg-share rover_description)/.." />
 
-  <!-- Arguments -->
   <arg name="urdf_file" default="$(find-pkg-share rover_description)/urdf/rover.urdf.xacro" />
   <arg name="rviz_config" default="$(find-pkg-share rover_description)/config/display.rviz" />
 
-  <!-- 1. Start Robot State Publisher (publishes TF tree and robot_description) -->
   <node pkg="robot_state_publisher" exec="robot_state_publisher" name="robot_state_publisher" output="screen">
     <param name="robot_description" value="$(command 'xacro $(var urdf_file)')" type="str" />
     <param name="use_sim_time" value="true" />
   </node>
 
-  <!-- 2. Start Gazebo Ignition Simulator -->
+  <!-- Define world file argument -->
+  <arg name="world_file" default="$(find-pkg-share rover_bringup)/worlds/bookstore.world" />
+
   <include file="$(find-pkg-share ros_gz_sim)/launch/gz_sim.launch.py">
-    <arg name="gz_args" value="-r empty.sdf" />
+    <arg name="gz_args" value="-r $(var world_file)" />
   </include>
 
-  <!-- 3. Spawn the robot in Gazebo (create node) -->
   <node pkg="ros_gz_sim" exec="create" name="spawn_robot" output="screen" args="-topic robot_description -name rover" />
 
-  <!-- 4. Start RViz2 -->
+  <node pkg="ros_gz_bridge" exec="parameter_bridge" name="ros_gz_bridge" output="screen">
+    <param name="config_file" value="$(var gazebo_config_path)" />
+  </node>
+
   <node pkg="rviz2" exec="rviz2" name="rviz2" output="screen" args="-d $(var rviz_config)">
     <param name="use_sim_time" value="true" />
   </node>
