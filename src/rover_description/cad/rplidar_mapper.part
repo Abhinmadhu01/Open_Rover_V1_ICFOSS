@@ -1,0 +1,13 @@
+{
+    "configuration": "default",
+    "documentId": "00fa0d5c834512f1c1c7c8a2",
+    "documentMicroversion": "095a347fd294c3696cbe83e6",
+    "elementId": "77bd823a8dcbb66966d9e541",
+    "fullConfiguration": "default",
+    "id": "M2GB4pXItLK0oIJev",
+    "isStandardContent": false,
+    "name": "rplidar_mapper <1>",
+    "partId": "RXDD",
+    "suppressed": false,
+    "type": "Part"
+}

@@ -1,0 +1,16 @@
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/launch/rover_v1_gazebo.launch.xml
+/home/open_drone/open_rover_version1/install/rover_bringup/share/ament_index/resource_index/package_run_dependencies/rover_bringup
+/home/open_drone/open_rover_version1/install/rover_bringup/share/ament_index/resource_index/parent_prefix_path/rover_bringup
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/environment/ament_prefix_path.sh
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/environment/ament_prefix_path.dsv
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/environment/path.sh
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/environment/path.dsv
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/local_setup.bash
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/local_setup.sh
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/local_setup.zsh
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/local_setup.dsv
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/package.dsv
+/home/open_drone/open_rover_version1/install/rover_bringup/share/ament_index/resource_index/packages/rover_bringup
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/cmake/rover_bringupConfig.cmake
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/cmake/rover_bringupConfig-version.cmake
+/home/open_drone/open_rover_version1/install/rover_bringup/share/rover_bringup/package.xml

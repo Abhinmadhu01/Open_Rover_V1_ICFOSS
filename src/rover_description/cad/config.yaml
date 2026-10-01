@@ -1,0 +1,4 @@
+document_id: "00fa0d5c834512f1c1c7c8a2"
+assembly_name: "urdf_assembly"
+root: "base_link"
+drawFrames: true

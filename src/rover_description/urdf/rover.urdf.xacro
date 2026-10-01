@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="rover">
+
+  <!-- Include common properties -->
+  <xacro:include filename="common_properties.xacro" />
+
+  <!-- Include the mobile base -->
+  <xacro:include filename="mobile_base.xacro" />
+
+</robot>

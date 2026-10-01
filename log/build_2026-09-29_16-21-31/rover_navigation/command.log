@@ -1,0 +1,4 @@
+Invoking command in '/home/open_drone/open_rover_version1/build/rover_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/open_drone/open_rover_version1/build/rover_navigation -- -j32 -l32
+Invoked command in '/home/open_drone/open_rover_version1/build/rover_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/open_drone/open_rover_version1/build/rover_navigation -- -j32 -l32
+Invoking command in '/home/open_drone/open_rover_version1/build/rover_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/open_drone/open_rover_version1/build/rover_navigation
+Invoked command in '/home/open_drone/open_rover_version1/build/rover_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/open_drone/open_rover_version1/build/rover_navigation

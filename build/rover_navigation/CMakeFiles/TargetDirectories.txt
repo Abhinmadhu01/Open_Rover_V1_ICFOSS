@@ -1,0 +1,9 @@
+/home/open_drone/open_rover_version1/build/rover_navigation/CMakeFiles/uninstall.dir
+/home/open_drone/open_rover_version1/build/rover_navigation/CMakeFiles/rover_navigation_uninstall.dir
+/home/open_drone/open_rover_version1/build/rover_navigation/CMakeFiles/test.dir
+/home/open_drone/open_rover_version1/build/rover_navigation/CMakeFiles/edit_cache.dir
+/home/open_drone/open_rover_version1/build/rover_navigation/CMakeFiles/rebuild_cache.dir
+/home/open_drone/open_rover_version1/build/rover_navigation/CMakeFiles/list_install_components.dir
+/home/open_drone/open_rover_version1/build/rover_navigation/CMakeFiles/install.dir
+/home/open_drone/open_rover_version1/build/rover_navigation/CMakeFiles/install/local.dir
+/home/open_drone/open_rover_version1/build/rover_navigation/CMakeFiles/install/strip.dir

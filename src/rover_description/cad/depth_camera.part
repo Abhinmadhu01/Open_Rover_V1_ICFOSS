@@ -1,0 +1,13 @@
+{
+    "configuration": "default",
+    "documentId": "00fa0d5c834512f1c1c7c8a2",
+    "documentMicroversion": "095a347fd294c3696cbe83e6",
+    "elementId": "30e8d82f86211f502e5879e4",
+    "fullConfiguration": "default",
+    "id": "MzfFm+5ZsWNglEE+x",
+    "isStandardContent": false,
+    "name": "depth_camera <1>",
+    "partId": "JFD",
+    "suppressed": false,
+    "type": "Part"
+}
