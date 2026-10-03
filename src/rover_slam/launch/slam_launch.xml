@@ -1,0 +1,12 @@
+<launch>
+  <!-- Launch Gazebo simulation with rover (using SLAM rviz config) -->
+  <include file="$(find-pkg-share rover_bringup)/launch/rover_v1_gazebo.launch.xml">
+    <arg name="rviz_config" value="$(find-pkg-share rover_slam)/config/display.rviz" />
+  </include>
+
+  <!-- Launch slam_toolbox in async mode -->
+  <include file="$(find-pkg-share slam_toolbox)/launch/online_async_launch.py">
+    <arg name="slam_params_file" value="$(find-pkg-share rover_slam)/config/mapper_params_online_async.yaml" />
+  </include>
+
+</launch>
