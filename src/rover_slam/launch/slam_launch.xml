@@ -7,6 +7,7 @@
   <!-- Launch slam_toolbox in async mode -->
   <include file="$(find-pkg-share slam_toolbox)/launch/online_async_launch.py">
     <arg name="slam_params_file" value="$(find-pkg-share rover_slam)/config/mapper_params_online_async.yaml" />
+    <arg name="use_sim_time" value="true" />
   </include>
 
 </launch>
