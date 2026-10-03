@@ -214,9 +214,17 @@
   <!-- TF Dummy Links for Sensors -->
   <link name="camera_link" />
   <joint name="camera_joint" type="fixed">
-    <origin xyz="0.30 0.0 0.158382" rpy="0 0 0" />
+    <origin xyz="0.30 0 0.158382" rpy="0 0 -1.5708" />
     <parent link="base_link" />
     <child link="camera_link" />
+  </joint>
+
+  <!-- Optical frame: Z forward, X right, Y down (for point cloud / SLAM / Nav2) -->
+  <link name="camera_optical_link" />
+  <joint name="camera_optical_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 1.5708" />
+    <parent link="camera_link" />
+    <child link="camera_optical_link" />
   </joint>
 
   <link name="lidar_link" />
